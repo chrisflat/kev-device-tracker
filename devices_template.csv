@@ -1,0 +1,11 @@
+Client,Vendor,Product,Version,Internet-Facing,Notes
+Acme Corp,Fortinet,FortiGate 60F,7.2.8,Yes,Main office firewall + SSL VPN
+Acme Corp,Veeam,Backup & Replication,12.1,No,BDR server
+Acme Corp,ConnectWise,ScreenConnect,24.1,Yes,MSP remote access (all clients)
+Beta LLC,SonicWall,TZ370,7.0.1,Yes,
+Beta LLC,Microsoft,Exchange Server 2019,CU14,Yes,On-prem hybrid
+Gamma Dental,Ivanti,Connect Secure,22.7,Yes,Remote access VPN
+Gamma Dental,VMware,ESXi,8.0,No,Host cluster
+Delta Logistics,Palo Alto Networks,PA-440 / GlobalProtect,11.1,Yes,
+Delta Logistics,Cisco,ASA 5506,9.16,Yes,Branch VPN
+ALL CLIENTS,Fortinet,*,,Yes,Vendor-wide watch: alert on ANY Fortinet KEV
